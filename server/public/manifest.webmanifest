@@ -1,0 +1,8 @@
+{
+  "name": "RoadTrip Planner Pro",
+  "short_name": "RoadTrip",
+  "description": "Plan je autorit en vind hotels onderweg.",
+  "start_url": "/", "scope": "/", "display": "standalone",
+  "background_color": "#f5f7fb", "theme_color": "#123c65",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
