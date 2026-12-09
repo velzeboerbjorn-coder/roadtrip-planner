@@ -1,0 +1,6 @@
+{
+  "manifest_version": 3, "name": "RoadTrip Planner Pro", "version": "1.0.0",
+  "description": "Open RoadTrip Planner naast Google Maps.",
+  "action": { "default_popup": "popup.html", "default_title": "RoadTrip Planner" },
+  "permissions": ["tabs"], "host_permissions": ["https://www.google.com/maps/*"], "icons": {}
+}
