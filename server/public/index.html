@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#123c65"><meta name="description" content="Plan je roadtrip en vind hotels onderweg.">
+  <link rel="manifest" href="/manifest.webmanifest"><link rel="icon" href="/icon.svg"><link rel="stylesheet" href="/styles.css">
+  <title>RoadTrip Planner Pro</title>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/"><span class="brand-mark">↗</span><span>RoadTrip <b>Planner</b></span></a><button id="installBtn" class="install-btn" hidden>Installeren</button></header>
+<main class="shell">
+  <section class="hero"><div><p class="eyebrow">JOUW SLIMME REISASSISTENT</p><h1>Jouw reis.<br><span>Perfect gepland.</span></h1><p class="hero-copy">Bereken je route, kies hoelang je wilt rijden en ontdek hotels onderweg.</p></div><div class="hero-art" aria-hidden="true"><div class="route-line"></div><span class="pin pin-a">A</span><span class="pin pin-b">B</span><span class="car">🚙</span></div></section>
+  <section class="planner card">
+    <div class="section-head"><div><p class="eyebrow">NIEUWE ROADTRIP</p><h2>Waar ga je naartoe?</h2></div><span class="live-pill"><i></i> Route opvragen</span></div>
+    <form id="tripForm">
+      <div class="field-grid">
+        <label class="field"><span>Vertrekpunt</span><input id="origin" placeholder="Bijv. Alkmaar" required autocomplete="street-address"></label>
+        <label class="field"><span>Bestemming</span><input id="destination" placeholder="Bijv. Gardameer, Italië" required></label>
+        <label class="field"><span>Maximaal rijden per dag</span><select id="hours"><option value="4">4 uur</option><option value="5">5 uur</option><option value="6" selected>6 uur</option><option value="7">7 uur</option><option value="8">8 uur</option><option value="10">10 uur</option></select></label>
+        <label class="field"><span>Vertrekdatum</span><input id="date" type="date"></label>
+      </div>
+      <div class="form-bottom"><label class="check"><input id="traffic" type="checkbox" checked><span>Gebruik actuele verkeersinformatie als beschikbaar</span></label><button class="primary-btn" id="planBtn" type="submit">Plan mijn reis <span>→</span></button></div>
+    </form>
+    <p class="privacy-note">Je API-key blijft op de server. Je hoeft hem nooit in deze app in te vullen.</p>
+  </section>
+  <section id="results" class="results" hidden>
+    <div class="section-head"><div><p class="eyebrow">JOUW ROUTE</p><h2>Reisoverzicht</h2></div><span class="updated" id="updated"></span></div>
+    <div id="routeSummary" class="route-summary card"></div>
+    <div class="hotel-heading"><div><p class="eyebrow">OVERNACHTEN ONDERWEG</p><h2>Hotels bij je tussenstop</h2><p class="muted">Hotels in de buurt van je gekozen rijtijd.</p></div></div>
+    <div id="hotelList" class="hotel-list"></div><p class="hotel-disclaimer" id="hotelNote"></p>
+  </section>
+  <section class="features">
+    <article><span>🗺️</span><h3>Route in Maps</h3><p>Open je volledige route in Google Maps voor navigatie.</p></article>
+    <article><span>🏨</span><h3>Hotels onderweg</h3><p>Vind hotels in de buurt van je geplande tussenstop.</p></article>
+    <article><span>📱</span><h3>Altijd bij de hand</h3><p>Installeer de planner op je telefoon als app.</p></article>
+  </section>
+  <footer>RoadTrip Planner Pro · Route- en hotelgegevens zijn afhankelijk van beschikbare diensten.</footer>
+</main>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="/config.js"></script><script src="/app.js"></script>
+</body></html>
